@@ -1,4 +1,4 @@
-# ☾ ★ UZAY KALKAN — Turkish Debris Tracker
+#  UZAY KALKAN — Turkish Debris Tracker
 
 > **Uzay Çöpü Takip ve Çarpışma Önleme Sistemi**
 > Türk uydularının yörüngesindeki uzay çöpünü tespit eden, çarpışma riskini tahmin eden ve kaçınma manevrası öneren makine öğrenmesi tabanlı bir sistem.
@@ -13,19 +13,19 @@
 
 ---
 
-## ⚠️ Geliştirme Durumu
+##  Geliştirme Durumu
 
 > **Bu proje aktif olarak geliştirilmektedir ve henüz erken aşamadadır.**
 >
-> - 🚧 Türkiye Uzay Ajansı Hackathon 2026 kapsamında başlatıldı
-> - 🔬 Sentetik veri ve simülasyonlar kullanılıyor — henüz canlı TLE akışı entegre değil
-> - 🧪 ML modeli eğitilmiş ve entegre edilmiş durumda, ancak gerçek uzay gözetimi verileriyle doğrulanmadı
-> - 📝 Feature'lar ve görselleştirmeler aktif olarak iyileştiriliyor
-> - 💡 Katkı, öneri ve eleştirilere açığım — issue/PR açmaktan çekinmeyin!
+> -  Türkiye Uzay Ajansı Hackathon 2026 kapsamında başlatıldı
+> -  Sentetik veri ve simülasyonlar kullanılıyor — henüz canlı TLE akışı entegre değil
+> -  ML modeli eğitilmiş ve entegre edilmiş durumda, ancak gerçek uzay gözetimi verileriyle doğrulanmadı
+> -  Feature'lar ve görselleştirmeler aktif olarak iyileştiriliyor
+> -  Katkı, öneri ve eleştirilere açığım — issue/PR açmaktan çekinmeyin!
 
 ---
 
-## 📖 İçindekiler
+##  İçindekiler
 
 - [Proje Hakkında](#-proje-hakkında)
 - [Özellikler](#-özellikler)
@@ -43,7 +43,7 @@
 
 ---
 
-## 🚀 Proje Hakkında
+##  Proje Hakkında
 
 **UZAY KALKAN**, Türk uydularının (TÜRKSAT, GÖKTÜRK, İMECE, RASAT serileri) yörüngelerinde bulunan uzay çöpü ile olası çarpışmalarını tespit eden, değerlendiren ve önleyen bir karar destek sistemidir.
 
@@ -58,39 +58,39 @@ Düşük Dünya yörüngesi (LEO) ve jeostatik yörünge (GEO) civarında dolaş
 
 ---
 
-## ✨ Özellikler
+##  Özellikler
 
-### 📊 Merkezi Dashboard
+###  Merkezi Dashboard
 - 14 Türk uydusu için gerçek zamanlı durum izleme
 - ML tabanlı çarpışma uyarı sayıları
 - Yörünge tipi ve risk seviyesi dağılımı
 
-### 🌍 3D Yörünge Görselleştirme
+###  3D Yörünge Görselleştirme
 - Plotly tabanlı interaktif 3D Dünya küresi
 - Canlı uydu pozisyonları ve yörünge çizgileri
 - Uzay çöpü bulutunun 3D gösterimi
 - ML risk skoruna göre renkli yakın geçiş marker'ları
 
-### 🔭 Görüntü İşleme (Teleskop Simülasyonu)
+###  Görüntü İşleme (Teleskop Simülasyonu)
 - Sentetik yıldız alanı üretimi
 - Hareketli çöp parçalarının simülasyonu
 - OpenCV frame-difference algoritması ile tespit
 - Gerçek zamanlı tespit istatistikleri
 
-### ⚠️ Çarpışma Analizi Motoru
+### Çarpışma Analizi Motoru
 - Conjunction (yakın geçiş) tespit algoritması
 - NASA Conjunction Assessment metodolojisi (Mahalanobis mesafesi)
 - ML entegre 4 seviyeli risk sınıflandırması
 - Mesafe-zaman grafikleri
 
-### 🚀 Hohmann Kaçınma Manevrası
+###  Hohmann Kaçınma Manevrası
 - Klasik yörünge mekaniği formülleri
 - Delta-v (ΔV) hesaplama
 - Tsiolkovsky roket denklemi ile yakıt maliyeti
 - Çıkış + dönüş manevra planlama
 - 2D manevra diyagramı
 
-### 🤖 Makine Öğrenmesi (9/10 Seviye)
+###  Makine Öğrenmesi (9/10 Seviye)
 - **5 model karşılaştırması**: Random Forest, Gradient Boosting, XGBoost, Logistic Regression, Ensemble (Soft Voting)
 - **18 fizik tabanlı özellik** (11 ham + 7 türetilmiş)
 - **4 seviyeli risk**: Güvenli / Düşük / Yüksek / Kritik
@@ -100,7 +100,7 @@ Düşük Dünya yörüngesi (LEO) ve jeostatik yörünge (GEO) civarında dolaş
 
 ---
 
-## 🏗️ Mimari
+##  Mimari
 
 Sistem **merkezi veri pipeline** prensibiyle çalışır. Tüm sayfalar tek bir kaynak (`core.py`) üzerinden paylaşılan veriye erişir:
 
@@ -129,7 +129,7 @@ Sistem **merkezi veri pipeline** prensibiyle çalışır. Tüm sayfalar tek bir 
 
 ---
 
-## 🛠️ Kullanılan Teknolojiler
+##  Kullanılan Teknolojiler
 
 ### Backend / ML
 | Teknoloji | Sürüm | Amaç |
@@ -168,7 +168,7 @@ Sistem **merkezi veri pipeline** prensibiyle çalışır. Tüm sayfalar tek bir 
 
 ---
 
-## 📦 Kurulum
+##  Kurulum
 
 ### Gereksinimler
 - Python 3.10 veya üzeri
@@ -197,7 +197,7 @@ pip install xgboost shap
 
 ---
 
-## 🚀 Kullanım
+##  Kullanım
 
 ```bash
 streamlit run app.py
@@ -207,9 +207,9 @@ Uygulama varsayılan olarak `http://localhost:8501` adresinde açılır. İlk y�
 
 ---
 
-## 📄 Sayfalar ve Modüller
+##  Sayfalar ve Modüller
 
-### 1. 📊 Dashboard (`pages/1_Dashboard.py`)
+### 1.  Dashboard (`pages/1_Dashboard.py`)
 Genel sistem bakışı. Gerçek zamanlı KPI kartları:
 - Aktif uydular / takip edilen çöp sayısı
 - ML tabanlı çarpışma uyarı adedi
@@ -217,7 +217,7 @@ Genel sistem bakışı. Gerçek zamanlı KPI kartları:
 - Uydu durum tablosu (yükseklik, hız, periyot)
 - ML tahminli yakın geçiş listesi
 
-### 2. 🌍 3D Globe (`pages/2_3D_Globe.py`)
+### 2.  3D Globe (`pages/2_3D_Globe.py`)
 İnteraktif 3D Dünya görselleştirmesi:
 - Plotly `Surface` ile tekstürlenmiş Dünya küresi
 - Her uydu için renkli yörünge çizgileri
@@ -225,7 +225,7 @@ Genel sistem bakışı. Gerçek zamanlı KPI kartları:
 - Yakın geçiş marker'ları (ML risk rengine göre)
 - Uydu seçimi, yörünge süresi slider'ı
 
-### 3. 🔭 Image Detection (`pages/3_Image_Detection.py`)
+### 3.  Image Detection (`pages/3_Image_Detection.py`)
 Teleskop simülasyonu ve tespit:
 - Sentetik yıldız alanı (Gaussian PSF)
 - Hareketli çöp parçaları (streak efekti)
@@ -234,7 +234,7 @@ Teleskop simülasyonu ve tespit:
 - Kontur tabanlı bounding box
 - Tespit oranı ve hassasiyet ayarları
 
-### 4. ⚠️ Collision Analysis (`pages/4_Collision_Analysis.py`)
+### 4.  Collision Analysis (`pages/4_Collision_Analysis.py`)
 Çarpışma analizi ve manevra planlama:
 - Uydu seçimi + zaman penceresi
 - Conjunction tespit (find_conjunctions)
@@ -243,7 +243,7 @@ Teleskop simülasyonu ve tespit:
 - Hohmann kaçınma manevra planı (ΔV, yakıt, süre)
 - 2D manevra diyagramı
 
-### 5. 🤖 Model Detayları (`pages/5_ML_Prediction.py`)
+### 5.  Model Detayları (`pages/5_ML_Prediction.py`)
 ML model metrikleri ve açıklanabilirlik (5 tab):
 - **Model Karşılaştırma**: 5 modelin ROC, PR, confusion matrix, radar chart
 - **Feature Analizi**: Feature importance, dağılım, korelasyon matrisi
@@ -253,7 +253,7 @@ ML model metrikleri ve açıklanabilirlik (5 tab):
 
 ---
 
-## 🤖 Makine Öğrenmesi Detayları
+##  Makine Öğrenmesi Detayları
 
 ### Veri Üretimi
 NASA Conjunction Assessment metodolojisinden ilham alan fizik tabanlı sentetik veri:
@@ -333,7 +333,7 @@ P = (r²_combined / (2σ²)) · exp(−d² / (2σ²))
 
 ---
 
-## 📁 Proje Yapısı
+##  Proje Yapısı
 
 ```
 turkish-debris-tracker/
@@ -402,7 +402,7 @@ turkish-debris-tracker/
 
 ---
 
-## 🤝 Katkı
+##  Katkı
 
 Bu proje aktif geliştirme aşamasındadır ve katkılara açıktır!
 
@@ -423,13 +423,13 @@ Commit mesajları [Conventional Commits](https://www.conventionalcommits.org/) s
 
 ---
 
-## 📜 Lisans
+##  Lisans
 
 Bu proje **MIT Lisansı** altında dağıtılmaktadır. Detaylar için [LICENSE](LICENSE) dosyasına bakın.
 
 ---
 
-## 🙏 Teşekkürler
+##  Teşekkürler
 
 - **Türkiye Uzay Ajansı (TUA)** — Hackathon 2026 imkanı
 - **CelesTrak** — Halka açık TLE verisi
@@ -438,7 +438,7 @@ Bu proje **MIT Lisansı** altında dağıtılmaktadır. Detaylar için [LICENSE]
 
 ---
 
-## 📧 İletişim
+##  İletişim
 
 Sorular, öneriler veya işbirliği için issue açabilir veya doğrudan iletişime geçebilirsiniz.
 
@@ -446,10 +446,9 @@ Sorular, öneriler veya işbirliği için issue açabilir veya doğrudan iletiş
 
 <div align="center">
 
-**☾ ★ UZAY KALKAN**
 
-*Türk uydularının uzaydaki koruyucusu*
 
-Made with 💙 for Türkiye Uzay Ajansı
+
+
 
 </div>
